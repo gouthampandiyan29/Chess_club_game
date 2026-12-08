@@ -1,0 +1,12 @@
+{
+  "name": "Chess Club — Offline Chess",
+  "short_name": "Chess Club",
+  "description": "Play chess offline against the computer or with a friend.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#101510",
+  "theme_color": "#101510",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
+}
